@@ -1,0 +1,25 @@
+{
+  "schema": "web_game_playwright_client.v1",
+  "notes": "Primary payload uses required mouse/button fields and deterministic frame counts.",
+  "actions": [
+    {
+      "type": "mouse",
+      "buttons": ["left_mouse_button"],
+      "mouse_x": 920,
+      "mouse_y": 660,
+      "frames": 24
+    },
+    {
+      "type": "mouse",
+      "buttons": ["left_mouse_button"],
+      "mouse_x": 980,
+      "mouse_y": 560,
+      "frames": 24
+    },
+    {
+      "type": "keyboard",
+      "key": "Space",
+      "frames": 18
+    }
+  ]
+}
