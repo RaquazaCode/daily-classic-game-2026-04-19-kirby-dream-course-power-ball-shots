@@ -1,0 +1,9 @@
+phase=ready
+paused=false
+tick=533
+score=105
+shotsTaken=1
+enemiesLeft=3
+powerShotArmed=false
+ball=136.1,266.2 v=0.0,0.0
+message=Shot resolved. Line up your next shot.
